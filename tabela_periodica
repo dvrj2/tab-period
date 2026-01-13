@@ -1,0 +1,92 @@
+#!/bin/bash
+
+# =============================================================================
+# SCRIPT: Tabela Periódica CLI
+# DESCRIÇÃO: Interface principal para consulta da tabela periódica
+# AUTOR: Sistema de Consulta Química
+# =============================================================================
+
+# Configuração
+SCRIPT_DIR="$(dirname "$0")"
+DB_FILE="$SCRIPT_DIR/data/elementos.db"
+LIB_DIR="$SCRIPT_DIR/lib"
+
+# Importar biblioteca de funções
+if [[ -f "$LIB_DIR/functions.sh" ]]; then
+    source "$LIB_DIR/functions.sh"
+else
+    echo "ERRO: Biblioteca de funções não encontrada em $LIB_DIR/functions.sh"
+    exit 1
+fi
+
+# Verificar se arquivo de banco existe
+if [[ ! -f "$DB_FILE" ]]; then
+    echo -e "${RED}ERRO: Arquivo $DB_FILE não encontrado${NC}"
+    echo -e "${YELLOW}Crie o arquivo com o formato:${NC}"
+    echo "nome:simbolo:numero_atomico:massa_atomica:raio_ionico:categoria:config_eletronica"
+    exit 1
+fi
+
+# Menu principal - Processar argumentos
+main() {
+    case "$1" in
+        -n|--name)
+            if [[ -z "$2" ]]; then
+                echo -e "${RED}ERRO: Nome do elemento não fornecido${NC}"
+                echo -e "${YELLOW}Exemplo: $0 -n hidrogenio${NC}"
+                exit 1
+            fi
+            search_by_name "$2"
+            ;;
+        -s|--symbol)
+            if [[ -z "$2" ]]; then
+                echo -e "${RED}ERRO: Símbolo do elemento não fornecido${NC}"
+                echo -e "${YELLOW}Exemplo: $0 -s H${NC}"
+                exit 1
+            fi
+            search_by_symbol "$2" "$3"
+            ;;
+        -c|--config)
+            if [[ -z "$2" ]]; then
+                echo -e "${RED}ERRO: Símbolo do elemento não fornecido${NC}"
+                echo -e "${YELLOW}Exemplo: $0 -c H${NC}"
+                exit 1
+            fi
+            get_electron_config "$2" "$3"
+            ;;
+        -r|--radius)
+            if [[ -z "$2" ]]; then
+                echo -e "${RED}ERRO: Símbolo do elemento não fornecido${NC}"
+                echo -e "${YELLOW}Exemplo: $0 -r H${NC}"
+                exit 1
+            fi
+            get_ionic_radius "$2" "$3"
+            ;;
+	-f|--family)
+            if [[ "$2" == "--list" ]] || [[ -z "$2" ]]; then
+                list_families
+            elif [[ "$3" == "-s" ]] || [[ "$3" == "--simple" ]]; then
+                list_by_family_simple "$2"
+            else
+                list_by_family "$2"
+            fi
+            ;;
+        -l|--list)
+            list_all
+            ;;
+        -t|--table)
+            show_periodic_table
+            ;;
+        -h|--help|"")
+            show_help
+            ;;
+        *)
+            echo -e "${RED}ERRO: Opção inválida: $1${NC}"
+            echo -e "${YELLOW}Use -h para ver as opções disponíveis${NC}"
+            exit 1
+            ;;
+    esac
+}
+
+# Executar função principal
+main "$@"

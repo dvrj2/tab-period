@@ -1,0 +1,131 @@
+# Arquivo de Importacao em Lote - Elementos Quimicos Completos
+# Formato: nome:simbolo:numero_atomico:massa_atomica:raio_ionico:categoria
+# 
+# Este arquivo contem todos os 118 elementos da tabela periodica
+# Para importar: execute o script bulk_import.sh
+
+# Periodo 1 (ja existentes no banco)
+# hidrogenio:H:1:1.008:0.37:nao_metal
+# helio:He:2:4.003:0.32:gas_nobre
+
+# Periodo 2 (ja existentes no banco)
+# litio:Li:3:6.941:0.76:metal_alcalino
+# berilio:Be:4:9.012:0.27:metal_alcalino_terroso
+# boro:B:5:10.811:0.87:semimetal
+# carbono:C:6:12.011:0.67:nao_metal
+# nitrogenio:N:7:14.007:0.56:nao_metal
+# oxigenio:O:8:15.999:0.48:nao_metal
+# fluor:F:9:18.998:0.42:halogenio
+# neonio:Ne:10:20.180:0.38:gas_nobre
+
+# Periodo 3 (ja existentes no banco)
+# sodio:Na:11:22.990:1.02:metal_alcalino
+# magnesio:Mg:12:24.305:0.72:metal_alcalino_terroso
+# aluminio:Al:13:26.982:0.39:metal
+# silicio:Si:14:28.086:1.11:semimetal
+# fosforo:P:15:30.974:0.98:nao_metal
+# enxofre:S:16:32.065:0.88:nao_metal
+# cloro:Cl:17:35.453:0.79:halogenio
+# argonio:Ar:18:39.948:0.71:gas_nobre
+
+# Periodo 4 - Novos elementos
+escandio:Sc:21:44.956:0.75:metal_transicao
+titanio:Ti:22:47.867:0.61:metal_transicao
+vanadio:V:23:50.942:0.64:metal_transicao
+cromio:Cr:24:51.996:0.62:metal_transicao
+manganes:Mn:25:54.938:0.67:metal_transicao
+cobalto:Co:27:58.933:0.65:metal_transicao
+niquel:Ni:28:58.693:0.62:metal_transicao
+galio:Ga:31:69.723:0.62:metal
+germanio:Ge:32:72.630:0.73:semimetal
+arsenico:As:33:74.922:0.58:semimetal
+selenio:Se:34:78.971:0.50:nao_metal
+bromo:Br:35:79.904:0.94:halogenio
+criptonio:Kr:36:83.798:0.88:gas_nobre
+
+# Periodo 5 - Novos elementos
+rubidio:Rb:37:85.468:1.52:metal_alcalino
+estroncio:Sr:38:87.620:1.18:metal_alcalino_terroso
+itrio:Y:39:88.906:0.90:metal_transicao
+zirconio:Zr:40:91.224:0.72:metal_transicao
+niobio:Nb:41:92.906:0.64:metal_transicao
+molibdenio:Mo:42:95.950:0.69:metal_transicao
+tecnecio:Tc:43:98.000:0.64:metal_transicao
+rutenio:Ru:44:101.070:0.68:metal_transicao
+rodio:Rh:45:102.906:0.67:metal_transicao
+paladio:Pd:46:106.420:0.86:metal_transicao
+cadmio:Cd:48:112.411:0.95:metal_transicao
+indio:In:49:114.818:0.80:metal
+estanho:Sn:50:118.710:1.12:metal
+antimonio:Sb:51:121.760:0.76:semimetal
+telurio:Te:52:127.600:0.97:semimetal
+iodo:I:53:126.904:1.15:halogenio
+xenonio:Xe:54:131.293:1.08:gas_nobre
+
+# Periodo 6 - Novos elementos
+cesio:Cs:55:132.905:1.67:metal_alcalino
+bario:Ba:56:137.327:1.35:metal_alcalino_terroso
+hafnio:Hf:72:178.490:0.71:metal_transicao
+tantalo:Ta:73:180.948:0.64:metal_transicao
+tungstenio:W:74:183.840:0.66:metal_transicao
+renio:Re:75:186.207:0.63:metal_transicao
+osmio:Os:76:190.230:0.63:metal_transicao
+iridio:Ir:77:192.217:0.68:metal_transicao
+platina:Pt:78:195.084:0.80:metal_transicao
+talio:Tl:81:204.380:1.50:metal
+bismuto:Bi:83:208.980:1.03:metal
+polonio:Po:84:209.000:0.97:metal
+astato:At:85:210.000:1.40:halogenio
+radonio:Rn:86:222.000:1.20:gas_nobre
+
+# Periodo 7 - Novos elementos
+francio:Fr:87:223.000:1.80:metal_alcalino
+radio:Ra:88:226.000:1.43:metal_alcalino_terroso
+rutherfordio:Rf:104:267.000:0.60:metal_transicao
+dubnio:Db:105:268.000:0.60:metal_transicao
+seaborgio:Sg:106:271.000:0.60:metal_transicao
+bohrio:Bh:107:270.000:0.60:metal_transicao
+hassio:Hs:108:277.000:0.60:metal_transicao
+meitnerio:Mt:109:276.000:0.60:metal_transicao
+darmstadtio:Ds:110:281.000:0.60:metal_transicao
+roentgenio:Rg:111:280.000:0.60:metal_transicao
+copernicio:Cn:112:285.000:0.60:metal_transicao
+nihonio:Nh:113:284.000:0.60:metal
+flerovio:Fl:114:289.000:0.60:metal
+moscovio:Mc:115:288.000:0.60:metal
+livermorio:Lv:116:293.000:0.60:metal
+tenessino:Ts:117:292.000:0.60:halogenio
+oganessonio:Og:118:294.000:0.60:gas_nobre
+
+# Lantanideos - Serie dos Lantanideos
+lantanio:La:57:138.905:1.03:lantanideo
+cerio:Ce:58:140.116:1.01:lantanideo
+praseodimio:Pr:59:140.908:0.99:lantanideo
+neodimio:Nd:60:144.242:0.98:lantanideo
+promecio:Pm:61:145.000:0.97:lantanideo
+samario:Sm:62:150.360:0.96:lantanideo
+europio:Eu:63:151.964:0.95:lantanideo
+gadolinio:Gd:64:157.250:0.94:lantanideo
+terbio:Tb:65:158.925:0.92:lantanideo
+disprosio:Dy:66:162.500:0.91:lantanideo
+holmio:Ho:67:164.930:0.90:lantanideo
+erbio:Er:68:167.259:0.89:lantanideo
+tulio:Tm:69:168.934:0.88:lantanideo
+iterbio:Yb:70:173.045:0.87:lantanideo
+lutecio:Lu:71:174.967:0.86:lantanideo
+
+# Actinideos - Serie dos Actinideos
+actinio:Ac:89:227.000:1.12:actinideo
+torio:Th:90:232.038:0.94:actinideo
+protactinio:Pa:91:231.036:0.78:actinideo
+neptunio:Np:93:237.000:1.10:actinideo
+plutonio:Pu:94:244.000:1.00:actinideo
+americio:Am:95:243.000:0.98:actinideo
+curio:Cm:96:247.000:0.97:actinideo
+berquelio:Bk:97:247.000:0.96:actinideo
+californio:Cf:98:251.000:0.95:actinideo
+einstenio:Es:99:252.000:0.94:actinideo
+fermio:Fm:100:257.000:0.93:actinideo
+mendelevio:Md:101:258.000:0.92:actinideo
+nobelio:No:102:259.000:0.91:actinideo
+laurencio:Lr:103:262.000:0.90:actinideo

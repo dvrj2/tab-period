@@ -1,0 +1,32 @@
+# elementos.db
+# Formato: nome:simbolo:numero_atomico:massa_atomica:raio_ionico:categoria
+# Linhas iniciadas com # são comentários
+
+hidrogenio:H:1:1.008:0.37:nao_metal
+helio:He:2:4.003:0.32:gas_nobre
+litio:Li:3:6.941:0.76:metal_alcalino
+berilio:Be:4:9.012:0.27:metal_alcalino_terroso
+boro:B:5:10.811:0.87:semimetal
+carbono:C:6:12.011:0.67:nao_metal
+nitrogenio:N:7:14.007:0.56:nao_metal
+oxigenio:O:8:15.999:0.48:nao_metal
+fluor:F:9:18.998:0.42:halogenio
+neonio:Ne:10:20.180:0.38:gas_nobre
+sodio:Na:11:22.990:1.02:metal_alcalino
+magnesio:Mg:12:24.305:0.72:metal_alcalino_terroso
+aluminio:Al:13:26.982:0.39:metal
+silicio:Si:14:28.086:1.11:semimetal
+fosforo:P:15:30.974:0.98:nao_metal
+enxofre:S:16:32.065:0.88:nao_metal
+cloro:Cl:17:35.453:0.79:halogenio
+argonio:Ar:18:39.948:0.71:gas_nobre
+potassio:K:19:39.098:1.38:metal_alcalino
+calcio:Ca:20:40.078:1.00:metal_alcalino_terroso
+ferro:Fe:26:55.845:0.61:metal_transicao
+cobre:Cu:29:63.546:0.57:metal_transicao
+zinco:Zn:30:65.380:0.60:metal_transicao
+prata:Ag:47:107.868:1.15:metal_transicao
+ouro:Au:79:196.967:1.37:metal_transicao
+mercurio:Hg:80:200.590:1.19:metal_transicao
+chumbo:Pb:82:207.200:1.19:metal
+uranio:U:92:238.029:1.38:actinideo
